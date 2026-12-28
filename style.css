@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b1120;
+  color: #e5e7eb;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  background: #111827;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #263244;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.live-status {
+  color: #94a3b8;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-dot {
+  width: 9px;
+  height: 9px;
+  background: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background: #111827;
+  border-bottom: 1px solid #263244;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #cbd5e1;
+  background: #1e293b;
+  padding: 12px 25px;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  background: #2563eb;
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #f8fafc;
+}
+
+.page-heading p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.controls input {
+  width: 280px;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #334155;
+  background: #172033;
+  color: white;
+  outline: none;
+}
+
+.controls input:focus {
+  border-color: #38bdf8;
+}
+
+.table-container {
+  overflow-x: auto;
+  border: 1px solid #263244;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+thead {
+  background: #172033;
+}
+
+th {
+  padding: 16px;
+  text-align: left;
+  color: #94a3b8;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 13px 16px;
+  border-top: 1px solid #263244;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: #172033;
+}
+
+.coin-name {
+  font-weight: bold;
+  color: #f8fafc;
+}
+
+.price {
+  font-family: monospace;
+  font-weight: bold;
+}
+
+.percent {
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 9px 12px;
+  display: inline-block;
+  min-width: 95px;
+  text-align: center;
+  color: white;
+}
+
+.buy {
+  background: #16a34a;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+  display: inline-block;
+  min-width: 65px;
+}
+
+.sell {
+  background: #dc2626;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+  display: inline-block;
+  min-width: 65px;
+}
+
+.update-info {
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  font-size: 12px;
+  border-top: 1px solid #263244;
+}
+
+footer p {
+  margin-top: 7px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 16px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .navigation {
+    gap: 6px;
+    padding: 12px 5px;
+  }
+
+  .navigation a {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .controls input {
+    width: 100%;
+  }
+
+  .page-heading h1 {
+    font-size: 23px;
+  }
+}
