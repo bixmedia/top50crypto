@@ -359,12 +359,11 @@ async function refreshData() {
 searchInput.addEventListener("input", () => {
   const query = searchInput.value.trim().toUpperCase();
 
-  const filtered = currentRows.filter(row =>
+  const filtered = allRows.filter(row =>
     row.symbol.includes(query)
   );
 
-  // Re-render only the matching coins.
-  renderTable(filtered);
+  renderTable(filtered, false);
 });
 
 refreshData();
