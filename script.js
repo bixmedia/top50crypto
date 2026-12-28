@@ -210,7 +210,8 @@ function escapeHTML(value) {
   })[char]);
 }
 
-function renderTable(rows) {
+function renderTable(rows, saveRows = true) {
+  if (saveRows) allRows = rows;
   currentRows = rows;
 
   if (!rows.length) {
