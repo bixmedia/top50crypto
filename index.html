@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOP50CRYPTO | Binance Futures</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">TOP<span>50</span>CRYPTO</div>
+    <div class="live-status">
+      <span class="live-dot"></span> BINANCE FUTURES LIVE
+    </div>
+  </header>
+
+  <nav class="navigation">
+    <a href="?tf=D1">D1</a>
+    <a href="?tf=H4">H4</a>
+    <a href="?tf=H1">H1</a>
+    <a href="?tf=M15">M15</a>
+    <a href="?tf=M5">M5</a>
+  </nav>
+
+  <main class="container">
+
+    <section class="page-heading">
+      <h1 id="pageTitle">D1 — 24 часа</h1>
+      <p>Мониторинг Binance USDT-M Futures</p>
+    </section>
+
+    <section class="controls">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Поиск криптовалюты..."
+      >
+      <span id="coinCount">Загрузка монет...</span>
+    </section>
+
+    <div class="table-container">
+      <table id="marketTable">
+        <thead id="tableHead">
+          <tr>
+            <th>Монета</th>
+            <th>Цена</th>
+            <th>Изменение</th>
+            <th>Сигнал</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <tr>
+            <td colspan="4">Загрузка данных Binance...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="update-info" id="updateInfo">
+      Ожидание данных...
+    </div>
+
+  </main>
+
+  <footer>
+    TOP50CRYPTO © 2026
+    <p>Market data provided by Binance Futures API</p>
+  </footer>
+
+</body>
+</html>
