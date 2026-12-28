@@ -24,6 +24,7 @@ const updateInfo = document.getElementById("updateInfo");
 const searchInput = document.getElementById("searchInput");
 
 let currentRows = [];
+let allRows = [];
 let refreshTimer = null;
 
 pageTitle.textContent = config.title;
